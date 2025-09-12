@@ -4,4 +4,5 @@ Important Links:
 
 **Glossary:**
 Page 1: https://github.com/zc1778/password_keeper/wiki/Meeting-Summaries
+
 Page 2: https://github.com/zc1778/password_keeper/wiki/Three-Stakeholders-and-Requirements-and-What-They-Like-to-See 
