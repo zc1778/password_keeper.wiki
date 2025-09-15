@@ -1,1 +1,13 @@
-9/8/2025
+Sprint 1
+Date:9/8/2025:
+     Start: 10:30am End: 10:50 am Task: Met with group for first time and decide group name. Estimate: 15 minutes Actual: 20 Minutes 
+     Notes:  Decided PM for firs sprint was Zach, shared discord to communicate. Backfilled: 9/15/25
+Date: 9/12/2025:
+     Start: 10:35a, End: 10:50am Task: Small meeting in class. Estimate: 10 minutes Actual: 15 Minutes
+     Notes: Discussed Git and planned for meeting later that day at 2pm. Backfilled: 9/15/25
+Date: 9/12/2025
+     Start: 2pm End: 2:15pm Task: Meet for the first time outside of class. Estimate:25 minutes Actual 15 Minutes
+     Notes: Talked about possible requirements and what stakeholders we were interviewing. Backfilled: 9/15/25
+
+
+
