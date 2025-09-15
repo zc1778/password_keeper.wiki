@@ -37,3 +37,15 @@ Estimate: 20 Minutes
 Actual: 15 minutes
 Notes: Discussed goals concerning getting requirements from stakeholders. Got 1 stakeholder so far.
 Blackfilled: 9/15/25
+
+
+Week 2:
+
+Date: 9-16-25
+Start: Evening
+Task: Discussed with stakeholder and their suggested requirements
+End: DNE
+Estimate: 15 Minutes
+Actual: DNE
+Notes: Discussed what my stakeholder would like to see in our project and their requirements for it.
+Blackfilled: DNE
