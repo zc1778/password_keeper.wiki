@@ -7,8 +7,8 @@ End: 10:50 AM
 Task: Meet and Created Group Name
 Estimate: 20 Minutes
 Actual: 20 minutes
-Notes: Determined project leader for first sprint (Zach)
-Shared communication method: (Discord)
+Notes: Determined project leader for first sprint (Zach).
+Comnmunication Choice: (Discord)
 Blackfilled: 9/15/25
 
 Date: 9-12-25
