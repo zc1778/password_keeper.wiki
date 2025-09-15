@@ -1,1 +1,39 @@
 Week 1:
+
+
+Date: 9-08-25
+Start: 10:30 AM
+End: 10:50 AM
+Task: Meet and Created Group Name 
+Estimate: 20 Minutes
+Actual: 20 minutes
+Notes: Determined project leader for first sprint (Zach)
+Shared communication method: (Discord)
+Blackfilled: 9/15/25
+
+Date: 9-12-25
+Start: 10:20 AM
+End: 10:30 AM
+Task: Created a few Wiki pages
+Estimate: 10 Minutes
+Actual: 10 minutes
+Notes: Created a couple of the pages in the Git Wiki.
+Blackfilled: 9/15/25
+
+Date: 9-12-25
+Start: 10:35 AM
+End: 10:50 AM
+Task: Mini-meeting in class
+Estimate: 15 Minutes
+Actual: 15 minutes
+Notes: Discussed a planned meeting for 2:00PM later today.
+Blackfilled: 9/15/25
+
+Date: 9-12-25
+Start: 2:00 PM
+Task: First Meeting outside of class
+End: 2:15 PM
+Estimate: 20 Minutes
+Actual: 15 minutes
+Notes: Discussed goals concerning getting requirements from stakeholders. Got 1 stakeholder so far.
+Blackfilled: 9/15/25
