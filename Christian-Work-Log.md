@@ -2,21 +2,13 @@ Week 1:
 
 
 Date: 9-08-25
-
 Start: 10:30 AM
-
 End: 10:50 AM
-
 Task: Meet and Created Group Name
- 
 Estimate: 20 Minutes
-
 Actual: 20 minutes
-
 Notes: Determined project leader for first sprint (Zach)
-
 Shared communication method: (Discord)
-
 Blackfilled: 9/15/25
 
 Date: 9-12-25
