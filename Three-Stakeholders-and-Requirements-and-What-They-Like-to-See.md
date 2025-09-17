@@ -16,7 +16,19 @@ Stakeholder 2: Justin McClung (Matt's Roommate)
   * When you type a username that is saved it will autofill the password  
 
 
-Stakeholder 3: Edit When Found Stakeholder
+Stakeholder 3: Maghan Roberts (Nat's friend)
+  * Wants it organized and sercure
+  * Alphabetical and combine them into specfic categories
+  * Automatic Memory: does not like when it ask everytime for log-in or to remember them on this device
+  * Likes master password
+  * Strong encryption
+  * Warnings when data has been leaked
+  * Does not trust password generator
+  * Color options and dark/light mode
 
 
-Requirements (Could or We Could Do): Encryption
+
+
+
+
+Requirements (Could or We Could Do): Encryption, Alphabetical, Categories
