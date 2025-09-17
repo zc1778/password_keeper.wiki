@@ -27,6 +27,8 @@ Stakeholder 3: Maghan Roberts (Nat's friend)
   * Color options and dark/light mode
 
 
+Stakeholder 4:
+
 
 
 
