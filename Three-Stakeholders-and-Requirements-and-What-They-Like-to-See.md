@@ -27,10 +27,16 @@ Stakeholder 3: Maghan Roberts (Nat's friend)
   * Color options and dark/light mode
 
 
-Stakeholder 4:
+Stakeholder 4: Erin Hager (Christian's cousin)
+  * A reminder to change passwords for set determined period
+  * Secure and encrypted and organized
+  * Ability to secure access to password storage via pin or user authentication
+  * Warn user if password is too weak and prompt to change
+  * Store and display when the user password was first created and when it was last updated
+  * Wants easy access to edit or add new passwords
+  * Warning if same password is used across multiple websites
+  * Organized and searchable list of websites password is stored for
+  * Ability to autofill passwords when site is accessed and may require a user pin or authentication before autofilling is allowed
 
 
-
-
-
-Requirements (Could or We Could Do): Encryption, Alphabetical, Categories
+Requirements (Could or We Could Do): Encryption, Alphabetical, Categories, Autofill
