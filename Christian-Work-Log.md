@@ -42,10 +42,10 @@ Blackfilled: 9/15/25
 Week 2:
 
 Date: 9-16-25
-Start: Evening
-Task: Discussed with stakeholder and their suggested requirements
-End: DNE
+Start: 9:51 PM
+Task: Discussed with stakeholder and their suggested requirements. Documented stakeholder requirements into wiki on GitHub.
+End: 10:05 PM
 Estimate: 15 Minutes
-Actual: DNE
-Notes: Discussed what my stakeholder would like to see in our project and their requirements for it.
-Blackfilled: DNE
+Actual: 14 Minutes
+Notes: Discussed what my stakeholder(second-cousin) would like to see in our project and their requirements for it and then documented requirements into group Wiki.
+Blackfilled: 9/16/25
