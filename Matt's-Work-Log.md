@@ -16,5 +16,7 @@ Date: 9/15/2025:
      Start: 5:30pm End: 5:35pm Task: Interview Roommate as Stakeholder Estimate: 15 Minutes Actual: 5 Minutes  
      Notes: Interviewed my roommate as a stakeholder for some requirements and added it to the Wiki. Backfilled: N/A  
 
-
+Date: 9/19/2025  
+     Start: 5:10pm End: 5:30pm Task: Meet to narrow down requirements Estimate 15 minutes Actual: 20 Minutes  
+     Notes: Requirements: Stores Paswords, Associated Info, Easy to Edit, Master password to get into it, Searchable, Password Change Reminder  Backfilled: N/A
 
