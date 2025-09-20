@@ -52,3 +52,37 @@ Estimate: 5 Minutes
 Actual: 5 minutes  
 Notes: N/A  
 Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 9-15-25  
+Start: 11:40 AM  
+End: 12:00 PM  
+Task: Put together screenshots/explanation for how to put worklogs in the wiki for a team member.  
+Estimate: 5 Minutes  
+Actual: 20 minutes  
+Notes: Extra time was because I didn’t have discord installed on my laptop since I switched distros over the summer and using my phone would make it difficult to take and post screenshots. So I had to update my package repos and install discord on the slow internet here.  
+Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 9-19-25  
+Start: 5:00 PM  
+End:  5:40 PM  
+Task: Weekly Meeting  
+Estimate: 45 Minutes  
+Actual: 40 Minutes  
+Notes: Filtered Requirements  
+Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 9-20-25  
+Start: 2:20 PM  
+End:  3:50 PM  
+Task: Create/Edit Presentation  
+Estimate: 1 Hour 30 Minutes  
+Actual: 1 hour 20 Minutes  
+Notes: N/A  
+Blackfilled: N/A  
+
