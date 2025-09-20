@@ -49,3 +49,13 @@ Estimate: 15 Minutes
 Actual: 14 Minutes
 Notes: Discussed what my stakeholder(second-cousin) would like to see in our project and their requirements for it and then documented requirements into group Wiki.
 Blackfilled: 9/16/25
+
+
+Date: 9-19-25
+Start: 5:00 PM
+Task: Did an online meeting on Discord and discussed our main requirements this week. 
+End: 5:31 PM
+Estimate: 25 Minutes
+Actual: 31 Minutes
+Notes: Discussed what my stakeholder(second-cousin) would like to see in our project and their requirements for it and then documented requirements into group Wiki.
+Blackfilled: 9/16/25
