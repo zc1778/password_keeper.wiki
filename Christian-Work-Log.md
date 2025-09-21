@@ -50,12 +50,21 @@ Actual: 14 Minutes
 Notes: Discussed what my stakeholder(second-cousin) would like to see in our project and their requirements for it and then documented requirements into group Wiki.
 Blackfilled: 9/16/25
 
+Date: 9-16-25
+Start: 10:20 PM
+Task: Inputted my stakeholder requirements in the wiki for this week.
+End: 10:35 PM
+Estimate: 20 Minutes
+Actual: 15 minutes
+Notes: I put all the bullet points for my stakeholder's request and documented it in the group wiki.
+Blackfilled: 9/16/25
+
 
 Date: 9-19-25
 Start: 5:00 PM
-Task: Did an online meeting on Discord and discussed our main requirements this week. 
-End: 5:31 PM
+Task: Did an online meeting on Discord and discussed our main requirements this week. Picked five main requirements to focus towards. Gave ideas on how our project manager could present what we did for the first sprint. We gave pictures of each of us to the project manager so they can put it in the presentation for Monday.
+End: 5:35 PM
 Estimate: 25 Minutes
-Actual: 31 Minutes
-Notes: Discussed what my stakeholder(second-cousin) would like to see in our project and their requirements for it and then documented requirements into group Wiki.
-Blackfilled: 9/16/25
+Actual: 35 Minutes
+Notes: We all made a plan together on the requirements we would follow and gave pictures to the project manager(Zach) so he can put them in his group presentation to present on Monday.
+Blackfilled: 9/19/25
