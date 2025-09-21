@@ -63,8 +63,8 @@ Blackfilled: 9/16/25
 Date: 9-19-25
 Start: 5:00 PM
 Task: Did an online meeting on Discord and discussed our main requirements this week. Picked five main requirements to focus towards. Gave ideas on how our project manager could present what we did for the first sprint. We gave pictures of each of us to the project manager so they can put it in the presentation for Monday.
-End: 5:35 PM
+End: 5:40 PM
 Estimate: 25 Minutes
-Actual: 35 Minutes
+Actual: 40 Minutes
 Notes: We all made a plan together on the requirements we would follow and gave pictures to the project manager(Zach) so he can put them in his group presentation to present on Monday.
 Blackfilled: 9/19/25
