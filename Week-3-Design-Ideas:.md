@@ -1,3 +1,4 @@
 Goals for this Week: 
 
-* Make a database using MySQL or AMPPS.
+Determine API Design Proposals as a team.
+Determine what requirements we will first focus towards completing in Python and using API's.
