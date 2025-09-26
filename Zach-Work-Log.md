@@ -86,3 +86,35 @@ Actual: 1 hour 20 Minutes
 Notes: N/A  
 Blackfilled: N/A  
 
+--------------------------------------------------------------------
+
+Date: 9-22-25  
+Start: 10:10 AM  
+End:  10:20 AM  
+Task: Give a presentation for the first sprint.  
+Estimate: 10 minutes  
+Actual: 10 minutes  
+Notes: N/A  
+Blackfilled: 2-26-25  
+
+--------------------------------------------------------------------
+
+Date: 9-24-25  
+Start: 5:15 PM  
+End:  5:50 PM  
+Task: Add on to API Proposal Document  
+Estimate: 45 minutes  
+Actual: 35 minutes  
+Notes: Section concerning data and valid data. Example API Paths.  
+Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 9-26-25  
+Start: 5:00 PM  
+End:  5:10 PM  
+Task: Weekly Meeting  
+Estimate: 30 minutes  
+Actual: 10 minutes  
+Notes: Discussed paper prototype strategy for next week.  
+Blackfilled: N/A  
