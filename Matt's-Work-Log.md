@@ -18,8 +18,10 @@ Date: 9/15/2025:
 
 Date: 9/19/2025  
      Start: 5:10pm End: 5:30pm Task: Meet to narrow down requirements Estimate 15 minutes Actual: 20 Minutes  
-     Notes: Requirements: Stores Passwords, Associated Info, Easy to Edit, Master password to get into it, Searchable, Password Change Reminder. Also sent PM pictures for presentation  Backfilled: N/A  
-
+     Notes: Requirements: Stores Passwords, Associated Info, Easy to Edit, Master password to get into it,  Searchable, Password Change Reminder. Also sent PM pictures for presentation  Backfilled: N/A  
+  
+Sprint 2  
+  
 Date: 9/26/2025  
      Start: 5:00pm End: 5:10pm Task: Meet and discuss the paper protype Estimate: 15 Minutes Actual: 10  
      Notes: Christian took the the Prototype first and then Zach will take it then Matt then Nat. Backfilled: N/A  
