@@ -68,3 +68,38 @@ Estimate: 25 Minutes
 Actual: 40 Minutes
 Notes: We all made a plan together on the requirements we would follow and gave pictures to the project manager(Zach) so he can put them in his group presentation to present on Monday.
 Blackfilled: 9/19/25
+
+
+Week 3:
+
+Date: 9-25-25
+Start: 7:00 PM
+Task: Made the final adjustments to the group API Design Proposal Document
+End: 7:40 PM
+Estimate: 25 Minutes
+Actual: 40 Minutes
+Notes: I made some final adjustements to the API Design Proposal Document that Nat intially started and that shared with the group to make edits. I looked throughly on what was added and at our main requirements and added some additions like master password API stuff.
+Blackfilled: 9/30/25
+
+
+Date: 9-26-25
+Start: 5:00 PM
+Task: Did a meeting to discuss the success of the API Design Proposal and create a paper prototype plan strategy.
+End: 5:10 PM
+Estimate: 30 Minutes
+Actual: 10 Minutes
+Notes: We all made a plan together on a paper prototype and we would give the prototype to each group member of the group to add to it. Me being the first holder of the prototype. Did another meeting on Discord.
+Blackfilled: 9/30/25
+
+Date: 9-28-25
+Start: 11:15 PM
+Task: Created just a nice small logo we could include as a group for Password Keepers.
+End: 11:30 PM
+Estimate: 20 Minutes
+Actual: 15 Minutes
+Notes: I used some AI image generator as I can't create good art in the slightest, and I made a logo and drew some minor things on it that the AI couldn't create itself. 
+Blackfilled: 9/30/25
+
+
+Week 4:
+
