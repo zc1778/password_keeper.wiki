@@ -103,3 +103,13 @@ Blackfilled: 9/30/25
 
 Week 4:
 
+Date: 9-30-25
+Start: 9:00 PM
+Task: I worked on a paper prototype for our Password Keeper project. I am the first person to make this.
+End: 9:55 PM
+Estimate: 55 Minutes
+Actual: 55 Minutes
+Notes: I used some AI image generator as I can't create good art in the slightest, and I made a logo and drew some minor things on it that the AI couldn't create itself. 
+Blackfilled: 9/30/25
+
+
