@@ -109,7 +109,27 @@ Task: I worked on a paper prototype for our Password Keeper project. I am the fi
 End: 9:55 PM
 Estimate: 55 Minutes
 Actual: 55 Minutes
-Notes: I used some AI image generator as I can't create good art in the slightest, and I made a logo and drew some minor things on it that the AI couldn't create itself. 
-Blackfilled: 9/30/25
+Notes: I made and drew three pages of a paper prototype intro page, sign-up page, and a home page. I drew these three things in between classes at library, I stopped to go to another class.
+Blackfilled: 10/5/25
+
+Date: 9-30-25
+Start: 11:00 PM
+Task: I continued working on a paper prototype for our Password Keeper project. I am the first person to make this.
+End: 11:30 PM
+Estimate: 40 Minutes
+Actual: 30 Minutes
+Notes: I made and drew three pages of a paper prototype intro page, sign-up page, and a home page. I drew these three things in between classes at library and I finished it.
+Blackfilled: 10/5/25
+
+Date: 10-4-25
+Start: 12:00 PM
+Task: Did a meeting on Discord once again on Saturday to discuss the success of our paper prototype that we each drew up and discussed what I was going to present for the group at the end of the sprint on Monday.
+End: 12:10 PM
+Estimate: 15 Minutes
+Actual: 10 Minutes
+Notes: We all did our part and created a fairly good representation of our project using a paper prototype and discussed the stuff that I should present on Monday. Once again this meeting was short as we were told not to do much for this week, so I did a better job estimating our meeting time.
+Blackfilled: 10/5/25
+
+
 
 
