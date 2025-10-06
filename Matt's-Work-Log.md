@@ -25,4 +25,9 @@ Sprint 2
 Date: 9/26/2025  
      Start: 5:00pm End: 5:10pm Task: Meet and discuss the paper protype Estimate: 15 Minutes Actual: 10  
      Notes: Christian took the the Prototype first and then Zach will take it then Matt then Nat. Backfilled: N/A  
-
+Date 10/2/2025  
+     Start: 1:00pm End: 1:20pm Task: Finish the paper prototype Estimate: 25 Minutes Actual:20  
+     Notes: None Backfilled: 10/6/2025  
+Date: 10/4/2025  
+     Start: 12:00 End: 12:10 Task: Meet with Team for weekly meeting Estimate: 10 Minutes Actual: 10  
+     Notes: Met with the team and just reviewed what as been done this week. Backfilled: 10/6/2025  
