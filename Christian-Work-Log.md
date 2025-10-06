@@ -131,5 +131,14 @@ Notes: We all did our part and created a fairly good representation of our proje
 Blackfilled: 10/5/25
 
 
+Date: 10-6-25
+Start: 12:20 AM
+Task: Created my Sprint Project Manager presentation for the week.
+End: 1:40 AM
+Estimate: 1 Hour
+Actual: 1 Hour 20 Minutes
+Notes: I created 9 in-depth slides on PowerPoint covering what we did in this sprint which included our API Design Proposal and our Paper Prototype.
+Blackfilled: 10/6/25
+
 
 
