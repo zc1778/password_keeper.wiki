@@ -118,3 +118,25 @@ Estimate: 30 minutes
 Actual: 10 minutes  
 Notes: Discussed paper prototype strategy for next week.  
 Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 9-29-25  
+Start: 9:00 PM  
+End:  9:40 PM  
+Task: Add on to paper prototype.  
+Estimate: 1 hour  
+Actual: 40 minutes  
+Notes: Sketched out login page, browse page, and add page.  
+Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 10-04-25
+Start: 12:00 PM
+End:   PM
+Task: Weekly Meeting
+Estimate: 20 minutes
+Actual: 10 minutes
+Notes: Progress report for PM presentation, reviewed paper prototype.
+Blackfilled: N/A
