@@ -31,3 +31,9 @@ Date 10/2/2025
 Date: 10/4/2025  
      Start: 12:00 End: 12:10 Task: Meet with Team for weekly meeting Estimate: 10 Minutes Actual: 10  
      Notes: Met with the team and just reviewed what as been done this week. Backfilled: 10/6/2025  
+
+Sprint 3 PM Sprint  
+
+Date: 10/12/2025
+     Start 11:55am End 12:00pm Task: Plan team meeting Estimate: 5 Minutes Actual: 5 minutes  
+     Notes: Planned out my questions for the team for the meeting to check up on everything Backfilled: N/a  
