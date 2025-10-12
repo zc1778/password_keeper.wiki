@@ -47,4 +47,5 @@ DATE: 10/12/2025
      Notes: SQLite stuff is almost done now waiting for flask Backfilled: N/A  
 
 DATE: 10/12/2025
-     Start: 5:00 pm End: placekeeper Task: Meet with team for work progression Estimate: 20 minutes Actual: 
+     Start: 5:00 pm End: 5:10pm Task: Meet with team for work progression Estimate: 20 minutes Actual:10 minutes  
+     Notes: SQLite Stuff just needs the flask stuff to work Backfilled: N/A  
