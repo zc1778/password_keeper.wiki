@@ -45,3 +45,6 @@ Date: 10/12/2025
 DATE: 10/12/2025  
      Start: 1:25pm end 1:30 pm Task: reviewed the code in Github Estimate: 5 Minutes Actual: 5 minutes   
      Notes: SQLite stuff is almost done now waiting for flask Backfilled: N/A  
+
+DATE: 10/12/2025
+     Start: 5:00 pm End: placekeeper Task: Meet with team for work progression Estimate: 20 minutes Actual: 
