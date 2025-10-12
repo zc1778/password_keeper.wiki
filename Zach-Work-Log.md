@@ -139,4 +139,26 @@ Task: Weekly Meeting
 Estimate: 20 minutes  
 Actual: 10 minutes  
 Notes: Progress report for PM presentation, reviewed paper prototype.  
+Blackfilled: N/A 
+
+--------------------------------------------------------------------
+
+Date: 10-08-25  
+Start: 11:20 AM  
+End:  12:25 PM  
+Task: Start writing initial SQLite code.  
+Estimate: 1 Hour  
+Actual: 1 hour, 5 minutes  
+Notes: Unfinished  
+Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 10-12-25  
+Start: 5:00 PM  
+End:  5:10 PM  
+Task: Weekly Meeting  
+Estimate: 25 minutes  
+Actual: 10 minutes  
+Notes: Discussed plans for implementing basic API and Database logic.  
 Blackfilled: N/A  
