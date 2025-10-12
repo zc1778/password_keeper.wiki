@@ -141,4 +141,33 @@ Notes: I created 9 in-depth slides on PowerPoint covering what we did in this sp
 Blackfilled: 10/6/25
 
 
+Week 4:
+
+Date: 10-11-25
+Start: 8:00 PM
+Task: I looked up how to use SQL Lite with Flask API.
+End: 8:20 PM
+Estimate: 30 Minutes
+Actual: 20 Minutes
+Notes: I found some useful information that gave me tips on how to pair SQL Lite and Flask API.
+Blackfilled: 10/12/25
+
+Date: 10-12-25
+Start: 5:00 PM
+Task: Had a productive meeting about our progress on the implementation phase for the week.
+End: 5:10 PM
+Estimate: 15 Minutes
+Actual: 10 Minutes
+Notes: Discussed as a group how the implementation phase is going so far and discussed wanting a printable API by the end of the sprint.
+Blackfilled: 10/12/25
+
+Date: 10-12-25
+Start: 4:30 PM
+Task: Worked on some code with Flask to get database data and looked up sources and referred to them in my document.
+End: 5:30 PM
+Estimate: 50 Minutes
+Actual: 1 hour
+Notes: I made some Flask tests on our password keeper database and trying to get the API sorted for it, about halfway finished.
+Blackfilled: 10/12/25
+
 
