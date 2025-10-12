@@ -34,10 +34,14 @@ Date: 10/4/2025
 
 Sprint 3 PM Sprint  
 
-Date: 10/12/2025
+Date 10/8/2025  
+    Start: 11:15am End 11:25a0 Task: Delegate Tasks to the team Estimate 20 Minutes Actual 10 Minutes  
+    Notes: Delegated SQLite to Zach The flask work to Christian and Nat to Debug it all Backfilled: 10/12/2025  
+ 
+Date: 10/12/2025  
      Start 11:55am End 12:00pm Task: Plan team meeting Estimate: 5 Minutes Actual: 5 minutes  
      Notes: Planned out my questions for the team for the meeting to check up on everything Backfilled: N/a  
 
-DATE: 10/12/2025 
-     Start: 1:25pm end 1:30 pm Task: reviewed the code in Github Estimate: 5 Minutes Actual: 5 minutes  
-     Notes: SQLite stuff is almost done now waiting for flask Backfilled: N/A
+DATE: 10/12/2025  
+     Start: 1:25pm end 1:30 pm Task: reviewed the code in Github Estimate: 5 Minutes Actual: 5 minutes   
+     Notes: SQLite stuff is almost done now waiting for flask Backfilled: N/A  
