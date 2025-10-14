@@ -49,3 +49,7 @@ DATE: 10/12/2025
 DATE: 10/12/2025
      Start: 5:00 pm End: 5:10pm Task: Meet with team for work progression Estimate: 20 minutes Actual:10 minutes  
      Notes: SQLite Stuff just needs the flask stuff to work Backfilled: N/A  
+
+Date 10/13/2025  
+     Start: 8:15pm End: 8:40 Pm Task: Team Status Update Estimate: 30 minutes Actual: 25 Minutes  
+     Notes: Filled out my first team staus update as PM Backfilled: N/A  
