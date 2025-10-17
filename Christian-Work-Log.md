@@ -174,11 +174,18 @@ Blackfilled: 10/12/25
 Week 6:
 
 Date: 10-17-25
+
 Start: 8:00 PM
-Task: WIP.
+
+Task: Discussed how flask and SQLite3 progress was going, and the test code
+
 End: 8:20 PM
-Estimate: 30 Minutes
-Actual: 20 Minutes
+
+Estimate: 10 Minutes
+
+Actual: 10 Minutes
+
 Notes: WIP
+
 Blackfilled: 10/17/25
 
