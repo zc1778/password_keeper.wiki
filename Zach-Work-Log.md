@@ -162,3 +162,23 @@ Estimate: 25 minutes
 Actual: 10 minutes  
 Notes: Discussed plans for implementing basic API and Database logic.  
 Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 10-17-25  
+Start: 1:00 PM  
+End:  1:10 PM  
+Task: Weekly Meeting  
+Estimate: 15 minutes  
+Actual: 10 minutes  
+Notes: Discussed flask/database progress.  
+Blackfilled: N/A  
+  
+Date: 10-17-25  
+Start: 9:20 PM  
+End:  10:30 PM  
+Task: Work on API/Database Implementation  
+Estimate: 1 hour  
+Actual: 1 hour 10 minutes  
+Notes: Got a single route working for a password entry into the table.  
+Blackfilled: N/A  
