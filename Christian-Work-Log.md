@@ -174,6 +174,7 @@ Blackfilled: 10/12/25
 Week 6:
 
 Date: 10-13-25
+
 Start: 3:00 PM
 Task: Created a test Flask that deals with adding entries to a database using Flask and SQLite3.
 End: 3:30 PM
