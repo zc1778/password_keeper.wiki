@@ -173,19 +173,29 @@ Blackfilled: 10/12/25
 
 Week 6:
 
+Date: 10-13-25
+Start: 3:00 PM
+Task: Created a test Flask that deals with adding entries to a database using Flask and SQLite3.
+End: 3:30 PM
+Estimate: 40 Minutes
+Actual: 30 Minutes
+Notes: Made a file called test_flask that inserts entries (name, username, email, password, note) into a database and it prints out a confirmation that the data was inserted into the table if you pull up the URL. This data is called in the file rather than through the URL.
+Blackfilled: 10/13/25
+
 Date: 10-17-25
-
-Start: 8:00 PM
-
-Task: Discussed how flask and SQLite3 progress was going, and the test code
-
-End: 8:20 PM
-
-Estimate: 10 Minutes
-
+Start: 1:00 PM
+Task: Discussed how Flask and SQLite database work was going in a weekly Discord meeting on Friday.
+End: 1:10 PM
+Estimate: 20 Minutes
 Actual: 10 Minutes
-
-Notes: WIP
-
+Notes: Discussed how we had files that showed evidence that data from passwords was entered into the database successfully. We used routes for add_entry to show this. Plan to make more additions the following weeks.
 Blackfilled: 10/17/25
 
+Date: 10-19-25
+Start: 7:10 PM
+Task: Made a small report highlighting some of the stuff I did over the week, including creating the test_flask.py and the database_flask.py files.
+End: 7:35 PM
+Estimate: 30 Minutes
+Actual: 25 Minutes
+Notes: Made a small report of my work to help my teammate and project manager, Matt, so it could help him write up his Project Manager report for the end of the sprint.
+Blackfilled: 10/19/25
