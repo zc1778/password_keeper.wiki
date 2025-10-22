@@ -201,3 +201,15 @@ Estimate: 30 Minutes
 Actual: 25 Minutes
 Notes: Made a small report of my work to help my teammate and project manager, Matt, so it could help him write up his Project Manager report for the end of the sprint.
 Blackfilled: 10/19/25
+
+Week 7:
+
+
+Date: 10-22-25
+Start: 10:20 AM
+Task: Talked about requirements and tasks for this week of Sprint 4.
+End: 10:50 PM
+Estimate: 30 Minutes
+Actual: 30 Minutes
+Notes: Talked about using Flask, SQLite, and front-end developement using HTML to show our database of passwords.
+Blackfilled: 10/22/25
