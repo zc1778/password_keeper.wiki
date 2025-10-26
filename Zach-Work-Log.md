@@ -182,3 +182,34 @@ Estimate: 1 hour
 Actual: 1 hour 10 minutes  
 Notes: Got a single route working for a password entry into the table.  
 Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 10-22-25  
+Start: 10:20 AM  
+End:  10:50 AM  
+Task: In class meeting  
+Estimate: 30 minutes  
+Actual: 30 minutes  
+Notes: Discussed possible things to work on like a front-end and further API work.  
+Blackfilled: N/A  
+
+Date: 10-22-25  
+Start: 5:30 PM  
+End: 5:40  PM  
+Task: Weekly meeting  
+Estimate: 20 minutes  
+Actual: 10 minutes  
+Notes: Made plans for who was working on what.  
+Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 10-25-25  
+Start: 8:00 PM  
+End: 9:25  PM  
+Task: Work on Front-End Stuff  
+Estimate: 1 hour  
+Actual: 1 hour and 25 minutes  
+Notes: Worked on initial index page.  
+Blackfilled: N/A  
