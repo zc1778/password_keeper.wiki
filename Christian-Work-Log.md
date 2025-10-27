@@ -207,9 +207,40 @@ Week 7:
 
 Date: 10-22-25
 Start: 10:20 AM
-Task: Talked about requirements and tasks for this week of Sprint 4.
+Task: Talked about requirements and tasks for this week of Sprint 4, during an in-class collaboration opportunity.
 End: 10:50 PM
 Estimate: 30 Minutes
 Actual: 30 Minutes
-Notes: Talked about using Flask, SQLite, and front-end developement using HTML to show our database of passwords.
+Notes: Talked about using Flask, SQLite, and front-end developement using HTML to show our database of passwords. Discussed having a group coding meeting on Saturday at 8PM.
 Blackfilled: 10/22/25
+
+
+Date: 10-23-25
+Start: 9:50 AM
+Task: Altered some code to get out flask coding data out for various functions such as get, delete, and update.
+End: 10:20 PM
+Estimate: 45 Minutes
+Actual: 30 Minutes
+Notes: Created a few test functions and execute commands to try and test printing out data for other functions.
+Blackfilled: 10/23/25
+
+
+Date: 10-25-25
+Start: 7:10 AM
+Task: Just worked on some flask and database components to see how the code responds.
+End: 7:35 PM
+Estimate: 20 Minutes
+Actual: 25 Minutes
+Notes: I just tested some things out mainly here.
+Blackfilled: 10/25/25
+
+
+
+Date: 10-25-25
+Start: 8:00 PM
+Task: Worked on creating a master password database as well as altering another database which stores all password components (name, username, password, email, note). Collaborated with fellow team members during this time frame
+End: 10:20 PM
+Estimate: 1 hour 30 Minutes
+Actual: 1 hour 20 Minutes
+Notes: Collaborated with fellow team members during this time frame to help create our Password Keeper project.
+Blackfilled: 10/25/25
