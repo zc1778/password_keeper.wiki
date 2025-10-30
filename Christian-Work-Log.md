@@ -239,7 +239,7 @@ Blackfilled: 10/25/25
 Date: 10-25-25
 Start: 8:00 PM
 Task: Worked on creating a master password database as well as altering another database which stores all password components (name, username, password, email, note). Collaborated with fellow team members during this time frame
-End: 10:20 PM
+End: 9:20 PM
 Estimate: 1 hour 30 Minutes
 Actual: 1 hour 20 Minutes
 Notes: Collaborated with fellow team members during this time frame to help create our Password Keeper project.
