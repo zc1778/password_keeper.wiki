@@ -213,3 +213,25 @@ Estimate: 1 hour
 Actual: 1 hour and 25 minutes  
 Notes: Worked on initial index page.  
 Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 10-29-25  
+Start: 5:30 PM  
+End:  6:10 PM  
+Task: Work on Front-End Stuff  
+Estimate: 1 hour  
+Actual: 40 minutes  
+Notes: Added login and registration page.  
+Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 11-2-25  
+Start: 12:00 PM  
+End: 1:00 PM  
+Task: Work on Front-End Stuff  
+Estimate: 1 hour  
+Actual: 1 hour  
+Notes: Added browse and add entry page. Not finished.  
+Blackfilled: N/A  
