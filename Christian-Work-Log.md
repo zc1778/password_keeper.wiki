@@ -248,6 +248,16 @@ Blackfilled: 10/25/25
 Week 8:
 
 
+Date: 10-31-25
+Start: 10:35 AM
+Task: Talked primarily about how things were going on the project.
+End: 10:50 AM
+Estimate: 15 Minutes
+Actual: 15 Minutes
+Notes: Talked about the progress towards the password manager briefly and progress made towards both the front and back ends of the project.
+Blackfilled: 11/3/25
+
+
 Date: 11-2-25
 Start: 7:10 PM
 Task: Worked on some minor code for backend.
@@ -259,6 +269,8 @@ Blackfilled: 11/3/25
 
 
 Week 9:
+
+
 
 Date: 11-2-25
 Start: 
