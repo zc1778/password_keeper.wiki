@@ -244,3 +244,27 @@ Estimate: 1 hour 30 Minutes
 Actual: 1 hour 20 Minutes
 Notes: Collaborated with fellow team members during this time frame to help create our Password Keeper project.
 Blackfilled: 10/25/25
+
+Week 8:
+
+
+Date: 11-2-25
+Start: 7:10 PM
+Task: Worked on some minor code for backend.
+End: 7:30 PM
+Estimate: 30 Minutes
+Actual: 20 Minutes
+Notes: Did some minor code snippet edits for the back-end with plans to finish the back-end in the next few days after being sick for a few days.
+Blackfilled: 11/3/25
+
+
+Week 9:
+
+Date: 11-2-25
+Start: 
+Task: Back End Work
+End: 
+Estimate: 2 Hours
+Actual: 
+Notes: DNE
+Blackfilled: 11/3/25
