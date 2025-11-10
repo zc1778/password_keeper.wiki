@@ -271,12 +271,11 @@ Blackfilled: 11/3/25
 Week 9:
 
 
-
-Date: 11-2-25
-Start: 
-Task: Back End Work
-End: 
+Date: 11-9-25
+Start: 4:45
+Task: Back End Work with databases creations and fucntions for add, get, remove, delete, update, and get all
+End: 7:00
 Estimate: 2 Hours
-Actual: 
-Notes: DNE
-Blackfilled: 11/3/25
+Actual: 2 Hours 15 Minutes 
+Notes: Did a decent  amount of backend work for tables and databases.
+Blackfilled: 11/9/25
