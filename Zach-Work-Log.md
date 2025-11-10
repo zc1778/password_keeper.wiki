@@ -235,3 +235,25 @@ Estimate: 1 hour
 Actual: 1 hour  
 Notes: Added browse and add entry page. Not finished.  
 Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 11-6-25  
+Start: 8:00 PM  
+End: 9:05 PM  
+Task: Work on Front-End Stuff  
+Estimate: 1 hour  
+Actual: 1 hour 5 minutes  
+Notes: Better flask linking handled between pages and resources.  
+Blackfilled: N/A  
+
+--------------------------------------------------------------------
+
+Date: 11-9-25  
+Start: 7:00 PM  
+End: 7:40 PM  
+Task: Some front and back end work.  
+Estimate: 1 hour  
+Actual: 40 minutes  
+Notes: Implemented POST functionality  
+Blackfilled: N/A  
