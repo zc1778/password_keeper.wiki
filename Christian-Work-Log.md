@@ -270,6 +270,41 @@ Blackfilled: 11/3/25
 
 Week 9:
 
+Date: 11-5-25
+Start: 9:40 AM
+Task: Got into our groups in class and discussed what we want to accomplish by the end of this sprint.
+End: 9:50 AM
+Estimate: 10 Minutes
+Actual: 10 Minutes
+Notes: We discussed the need to connect the database to the HTML and get some HTML pages that shows data being entered and stored with back-end.
+Blackfilled: 11/5/25
+
+Date: 11-7-25
+Start: 9:05 AM
+Task: Did another meeting and talked about doing peer to peer meeting sometime on Sunday and discussed how things were going back-end and front-end.
+End: 9:25 AM
+Estimate: 15 Minutes
+Actual: 20 Minutes
+Notes: Just checked up on how everyone was doing in the project and for the most part we felt we were in a good place when comparing to similiar groups.
+Blackfilled: 11/7/25
+
+Date: 11-9-25
+Start: 4:45
+Task: Back End Work with databases creations and fucntions for add, get, remove, delete, update, and get all
+End: 7:00
+Estimate: 2 Hours
+Actual: 2 Hours 15 Minutes 
+Notes: Did a decent  amount of backend work for tables and databases.
+Blackfilled: 11/9/25
+
+Date: 11-9-25
+Start: 4:45
+Task: Back End Work with databases creations and fucntions for add, get, remove, delete, update, and get all
+End: 7:00
+Estimate: 2 Hours
+Actual: 2 Hours 15 Minutes 
+Notes: Did a decent  amount of backend work for tables and databases.
+Blackfilled: 11/9/25
 
 Date: 11-9-25
 Start: 4:45
