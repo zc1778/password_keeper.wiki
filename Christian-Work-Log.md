@@ -289,28 +289,29 @@ Notes: Just checked up on how everyone was doing in the project and for the most
 Blackfilled: 11/7/25
 
 Date: 11-9-25
-Start: 4:45
+Start: 3:10 PM
+Task: Started planning and creating tables and database functions that could help connect with the front end.
+End: 3:25 PM
+Estimate: 30 Minutes
+Actual: 15 Minutes 
+Notes: Did short coding in flask on a couple of files and mainly looked at flask examples Thonny.
+Blackfilled: 11/9/25
+
+
+Date: 11-9-25
+Start: 4:45 PM
 Task: Back End Work with databases creations and fucntions for add, get, remove, delete, update, and get all
-End: 7:00
+End: 7:00 PM
 Estimate: 2 Hours
 Actual: 2 Hours 15 Minutes 
-Notes: Did a decent  amount of backend work for tables and databases.
+Notes: Did a decent amount of backend work for tables and databases.
 Blackfilled: 11/9/25
 
 Date: 11-9-25
-Start: 4:45
-Task: Back End Work with databases creations and fucntions for add, get, remove, delete, update, and get all
-End: 7:00
-Estimate: 2 Hours
-Actual: 2 Hours 15 Minutes 
-Notes: Did a decent  amount of backend work for tables and databases.
-Blackfilled: 11/9/25
-
-Date: 11-9-25
-Start: 4:45
-Task: Back End Work with databases creations and fucntions for add, get, remove, delete, update, and get all
-End: 7:00
-Estimate: 2 Hours
-Actual: 2 Hours 15 Minutes 
-Notes: Did a decent  amount of backend work for tables and databases.
-Blackfilled: 11/9/25
+Start: 7:00 PM
+Task: Did a peer-to-peer meeting on Sunday at 7:00 and discussed and worked on the front and back-end of the assignment.
+End: 7:40 PM
+Estimate: 30 Minutes
+Actual: 40 Minutes
+Notes: I worked some more on the flask portion to create databases and routes for the databases
+Blackfilled: 11/10/25
