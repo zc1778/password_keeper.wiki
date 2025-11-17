@@ -257,3 +257,16 @@ Estimate: 1 hour
 Actual: 40 minutes  
 Notes: Implemented POST functionality  
 Blackfilled: N/A  
+
+
+--------------------------------------------------------------------
+
+Date: 11-16-25  
+Start: 5:55 PM  
+End:  7: 05 PM  
+Task: Work on getting browse page to display data.  
+Estimate: 1 hour  
+Actual: 1 hour 10 minutes.  
+Notes: Button linking and browse page worked on. More detail in commit.  
+Blackfilled: N/A  
+
