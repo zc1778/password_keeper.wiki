@@ -315,3 +315,34 @@ Estimate: 30 Minutes
 Actual: 40 Minutes
 Notes: I worked some more on the flask portion to create databases and routes for the databases
 Blackfilled: 11/10/25
+
+
+Week 10:
+
+Date: 11-14-25
+Start: 6:10 PM
+Task: I looked at some guides online on how to go about connecting flask and html code together, and how to visually show the database data in html
+End: 6:35 PM
+Estimate: 30 Minutes
+Actual: 25 Minutes
+Notes: I looked at some guides online on how to go about connecting flask and html code together, and how to visually show the database data in html. Video URL: https://www.bing.com/videos/riverview/relatedvideo&q=flask+html+link+video&&mid=0869F04EAAF5C82134C00869F04EAAF5C82134C0&mmscn=mtsc&aps=660&FORM=VRDGAR
+Blackfilled: 11/16/25
+
+
+Date: 11-16-25
+Start: 6:30 PM
+Task: Worked on the back end of the project.
+End: 9:05 PM
+Estimate: 2 Hours
+Actual: 2 Hours 35 Minutes
+Notes: I worked in api-main and added some app routes to help connect data to databases so it can be shown in HTML. I also troubledshooted and fixed some minor coding errors in database-creation and database-functions.
+Blackfilled: 11/16/25
+
+Date: 11-16-25
+Start: 10:30 PM
+Task: Did some more back-end coding work and tested the back-end portions.
+End: 10:55 PM
+Estimate: 40 Minutes
+Actual: 25 Minutes
+Notes: I worked in api-main and added some app routes to help connect data to databases so it can be shown in HTML. I also troubledshooted and fixed some minor coding errors in database-creation and database-functions. I did some finally fixes before calling it a night.
+Blackfilled: 11/16/25
