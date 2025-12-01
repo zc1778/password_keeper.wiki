@@ -346,3 +346,15 @@ Estimate: 40 Minutes
 Actual: 25 Minutes
 Notes: I worked in api-main and added some app routes to help connect data to databases so it can be shown in HTML. I also troubledshooted and fixed some minor coding errors in database-creation and database-functions. I did some finally fixes before calling it a night.
 Blackfilled: 11/16/25
+
+
+Week 12:
+
+Date: 12-1-25
+Start: 10:10 AM
+Task: Gathered in groups and discussed what are plan is to get our project finished in time for final presentations next Friday. We 
+End: 10:50 AM
+Estimate: 30 Minutes
+Actual: 25 Minutes
+Notes: We decided that we need to create more HTML pages specifically for a search page to search for specific passwords based on category, and work on the back end to display the passwords entered into the database.
+Blackfilled: 11/16/25
